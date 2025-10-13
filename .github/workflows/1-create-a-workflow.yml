@@ -3,7 +3,7 @@ name: Step 1, Create a workflow
 # This step triggers after every push to welcome-workflow.
 # This workflow updates from step 1 to step 2.
 
-# This will run every time we push to welcome-workflow.
+# #This will run every time we push to welcome-workflow.
 # Reference: https://docs.github.com/en/actions/learn-github-actions/events-that-trigger-workflows
 on:
   workflow_dispatch:
